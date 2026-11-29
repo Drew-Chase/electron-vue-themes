@@ -297,7 +297,7 @@
             "font_weight": null
           },
           "property": {
-            "color": "#6af699ff",
+            "color": "#82aaffff",
             "font_style": null,
             "font_weight": null
           },
@@ -698,7 +698,7 @@
             "font_weight": null
           },
           "property": {
-            "color": "#00ff88ff",
+            "color": "#82aaffff",
             "font_style": null,
             "font_weight": null
           },
@@ -1099,7 +1099,7 @@
             "font_weight": null
           },
           "property": {
-            "color": "#00aa66ff",
+            "color": "#3366ccff",
             "font_style": null,
             "font_weight": null
           },
@@ -1395,7 +1395,7 @@
             "font_weight": null
           },
           "boolean": {
-            "color": "#ee3366ff",
+            "color": "#ff4579ff",
             "font_style": null,
             "font_weight": null
           },
@@ -1475,7 +1475,7 @@
             "font_weight": null
           },
           "number": {
-            "color": "#ffaa66ff",
+            "color": "#ffbf7aff",
             "font_style": null,
             "font_weight": null
           },
@@ -1500,7 +1500,7 @@
             "font_weight": null
           },
           "property": {
-            "color": "#55ee88ff",
+            "color": "#82aaffff",
             "font_style": null,
             "font_weight": null
           },
@@ -1545,7 +1545,7 @@
             "font_weight": null
           },
           "string": {
-            "color": "#55ee88ff",
+            "color": "#6af699ff",
             "font_style": null,
             "font_weight": null
           },
